@@ -1,4 +1,6 @@
 # Hướng dẫn cài đặt và sử dụng Telegram Bot quản lý tài chính
+
+[English overview](README-EN.md)
 ---
 ## UPDATES
  ### Tách dòng gửi tin nhắn khi báo cáo quá nhiều giao dịch 
